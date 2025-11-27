@@ -1,0 +1,43 @@
+<div class="container-fluid mt-4">
+    <h2 class="mb-4"><i class="bi bi-clock-fill text-info me-2"></i>À Regarder Plus Tard</h2>
+    
+    <div *ngIf="films.length === 0" class="text-center py-5">
+        <i class="bi bi-clock" style="font-size: 3rem; color: #ccc;"></i>
+        <p class="text-muted mt-3">Aucun film dans votre liste "À regarder plus tard".</p>
+        <a routerLink="/films" class="btn btn-primary">Parcourir les films</a>
+    </div>
+
+    <div *ngIf="films.length > 0" class="row g-4">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3" *ngFor="let film of films">
+            <div class="card h-100 shadow-sm" [ngClass]="getCategoryBorderClass(film.category)" style="border-width: 3px !important;">
+                <div *ngIf="film.imageUrl" class="position-relative">
+                    <img [src]="film.imageUrl" [alt]="film.title" class="card-img-top" style="height: 300px; object-fit: cover;" 
+                         onerror="this.src='https://via.placeholder.com/300x400/cccccc/666666?text=No+Image'" />
+                    <div class="position-absolute top-0 end-0 m-2">
+                        <span class="badge" [ngClass]="getCategoryColorClass(film.category)">{{ film.category }}</span>
+                    </div>
+                </div>
+                <div *ngIf="!film.imageUrl" class="bg-light d-flex align-items-center justify-content-center" style="height: 300px;">
+                    <div class="text-center text-muted">
+                        <i class="bi bi-image" style="font-size: 3rem;"></i>
+                        <p class="mt-2 mb-0">No Image</p>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title mb-3">{{ film.title }}</h5>
+                    <div class="mb-2">
+                        <small class="text-muted d-block">
+                            <i class="bi bi-person"></i> <strong>Director:</strong> {{ film.director }}
+                        </small>
+                    </div>
+                    <div class="mb-3">
+                        <small class="text-muted">
+                            <i class="bi bi-calendar"></i> <strong>Year:</strong> {{ film.year }}
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

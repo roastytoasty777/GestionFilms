@@ -1,0 +1,10 @@
+<div class="container mt-4">
+  <h3>Profil d'utilisateur</h3>
+  <div *ngIf="auth.isloggedIn; else notLogged">
+    <p><strong>Nom d'utilisateur:</strong> {{ auth.loggedUser }}</p>
+    <p><strong>Roles:</strong> {{ auth.roles }}</p>
+  </div>
+  <ng-template #notLogged>
+    <p>Vous n'êtes pas connecté. <a routerLink="/login">Se connecter</a></p>
+  </ng-template>
+</div>

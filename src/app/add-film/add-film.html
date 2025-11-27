@@ -1,0 +1,36 @@
+<div class="container mt-4">
+  <h3>Ajouter un Film</h3>
+  <form #f="ngForm" (ngSubmit)="save()">
+    <div class="mb-3">
+      <label class="form-label">Titre</label>
+      <input class="form-control" [(ngModel)]="film.title" name="title" required />
+      <div *ngIf="f.submitted && !film.title" class="text-danger small">Le titre est requis.</div>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Réalisateur</label>
+      <input class="form-control" [(ngModel)]="film.director" name="director" required />
+      <div *ngIf="f.submitted && !film.director" class="text-danger small">Le réalisateur est requis.</div>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Année</label>
+      <input type="number" class="form-control" [(ngModel)]="film.year" name="year" required min="1888" />
+      <div *ngIf="f.submitted && (!film.year || film.year < 1888)" class="text-danger small">Veuillez saisir une année valide.</div>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Catégorie</label>
+      <input class="form-control" [(ngModel)]="film.category" name="category" required placeholder="Ex: Action, Drama, Science Fiction..." />
+      <div *ngIf="f.submitted && !film.category" class="text-danger small">La catégorie est requise.</div>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">URL de l'image</label>
+      <input type="url" class="form-control" [(ngModel)]="film.imageUrl" name="imageUrl" placeholder="https://..." />
+      <small class="text-muted">URL de l'affiche du film (optionnel)</small>
+    </div>
+
+    <button type="button" class="btn btn-secondary" (click)="cancel()">Annuler</button>
+    <button type="submit" class="btn btn-primary" [disabled]="f.invalid">
+    <span *ngIf="loading.loading$ | async" class="spinner-border spinner-border-sm action-spinner me-1" role="status" aria-hidden="true"></span>
+      Enregistrer
+    </button>
+  </form>
+</div>

@@ -1,0 +1,168 @@
+{
+  "Film": [
+    {
+      "id": "1",
+      "title": "The Matrix",
+      "director": "The Wachowskis",
+      "year": 1999,
+      "category": "Science Fiction",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Interstellar",
+      "director": "Christopher Nolan",
+      "year": 2014,
+      "category": "Science Fiction",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+    },
+    {
+      "id": "3",
+      "title": "The Dark Knight",
+      "director": "Christopher Nolan",
+      "year": 2008,
+      "category": "Action",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Inception",
+      "director": "Christopher Nolan",
+      "year": 2010,
+      "category": "Science Fiction",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Pulp Fiction",
+      "director": "Quentin Tarantino",
+      "year": 1994,
+      "category": "Crime",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg"
+    },
+    {
+      "id": "6",
+      "title": "The Godfather",
+      "director": "Francis Ford Coppola",
+      "year": 1972,
+      "category": "Crime",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
+    },
+    {
+      "id": "7",
+      "title": "Forrest Gump",
+      "director": "Robert Zemeckis",
+      "year": 1994,
+      "category": "Drama",
+      "imageUrl": "https://i.pinimg.com/1200x/13/98/2a/13982aedfb82420cbcf1b44f616539f4.jpg"
+    },
+    {
+      "id": "8",
+      "title": "The Shawshank Redemption",
+      "director": "Frank Darabont",
+      "year": 1994,
+      "category": "Drama",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg"
+    },
+    {
+      "id": "9",
+      "title": "Fight Club",
+      "director": "David Fincher",
+      "year": 1999,
+      "category": "Drama",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg"
+    },
+    {
+      "id": "10",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "director": "Peter Jackson",
+      "year": 2001,
+      "category": "Fantasy",
+      "imageUrl": "https://i.pinimg.com/736x/9f/a0/5b/9fa05b2c797e4b7cb45c043a556b91c4.jpg"
+    },
+    {
+      "id": "11",
+      "title": "Avatar",
+      "director": "James Cameron",
+      "year": 2009,
+      "category": "Science Fiction",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/jRXYjXNq0Cs2TcJjLkki24MLp7u.jpg"
+    },
+    {
+      "id": "12",
+      "title": "Titanic",
+      "director": "James Cameron",
+      "year": 1997,
+      "category": "Drama",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+    },
+    {
+      "id": "13",
+      "title": "Jurassic Park",
+      "director": "Steven Spielberg",
+      "year": 1993,
+      "category": "Adventure",
+      "imageUrl": "https://i.pinimg.com/736x/a8/a7/70/a8a7702721817c8289afefe6a8db969f.jpg"
+    },
+    {
+      "id": "14",
+      "title": "The Avengers",
+      "director": "Joss Whedon",
+      "year": 2012,
+      "category": "Action",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg"
+    },
+    {
+      "id": "15",
+      "title": "The Silence of the Lambs",
+      "director": "Jonathan Demme",
+      "year": 1991,
+      "category": "Thriller",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg"
+    }
+  ],
+  "User": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123",
+      "roles": [
+        "ADMIN"
+      ]
+    },
+    {
+      "id": "2",
+      "username": "kais",
+      "password": "123",
+      "roles": [
+        "USER"
+      ]
+    },
+    {
+      "id": "3",
+      "username": "mostfa",
+      "password": "123",
+      "roles": [
+        "USER"
+      ]
+    }
+  ],
+  "UserFilmList": [
+    {
+      "id": "74ac",
+      "username": "mostfa",
+      "favorites": [
+        "3"
+      ],
+      "watchLater": [
+        "3",
+        "8"
+      ],
+      "watched": [
+        "2",
+        "5",
+        "7"
+      ]
+    }
+  ]
+}
